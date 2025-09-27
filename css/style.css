@@ -1,0 +1,481 @@
+/* Variables */
+:root {
+  --primary-color: #28a745;
+  --secondary-color: #007bff;
+  --accent-color: #ff6f00;
+  --background-color: #f4f9f5;
+  --dark-color: #1d1d1d;
+  --text-color: #333;
+  --light-gray: #e0e0e0;
+  --border-radius: 1.2rem;
+  --transition: 0.3s ease;
+}
+/* Variables */
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  height: 100%;
+}
+
+/* Logo */
+.img-header {
+  max-width: 80px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  transform: translateX(-75px);
+}
+
+.img-header:hover {
+  transform: translateX(-75px) scale(1.05); 
+  box-shadow: 1px 1px 5px rgba(31, 28, 28, 0.5);
+}
+/* Logo */
+
+/* Perfil de usuario */
+.dropdown-menu {
+  border-radius: 11px;
+  font-size: 14px;
+  min-width: 200px;
+  font-weight: bold;
+  color: #555;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #f1f1f1;
+}
+
+.rounded-circle {
+  padding: 0;
+  object-fit: cover;
+}
+
+.navbar-nav .nav-link img {
+  margin-top: -2px;
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+}
+/* Perfil de usuario */
+
+/* Banner */
+.banner {
+  background-image: url('../images/bannerTurismo.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  position: relative;
+  width: 100%;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.card.active {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  opacity: 0.7;
+  transform: scale(1.03);
+}
+
+.card.active .btn {
+  position: relative;
+  background-color: #fff; /* o el color que uses para el botón */
+  opacity: 1;             /* forzar opacidad plena */
+  z-index: 10;
+}
+
+
+/* Tipos de Turismo */
+.card-category {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--border-radius);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  color: white;
+  transition: transform var(--transition);
+}
+
+.card-category:hover {
+  transform: scale(1.03);
+}
+
+.category-urbano {
+  background-image: url('../images/surfCity.jpg');
+}
+
+.category-playa {
+  background-image: url('../images/cerroVerde.jpeg');
+}
+
+.category-montaña {
+  background-image: url('../images/suchitoto.jpg');
+}
+
+.navbar-custom {
+  background-color: var(--primary-color);
+}
+
+.navbar-custom .nav-link {
+  color: white;
+  font-weight: 500;
+  
+  text-transform: uppercase;
+  border-radius: 20px;
+  margin-left: 5px; /* Esto separa un poco los botones entre si */
+}
+.turismo{
+text-align: center;
+}
+
+.navbar-custom .nav-link:hover {
+  color: white;
+  background-color: rgb(47, 105, 239);
+  border-radius: 20px;
+}
+/* Ajustar los botones */
+.navbar-custom .nav-link.buttonfix-link {
+  white-space: nowrap; /* Evita que el texto se divida en varias líneas */
+  min-width: 130px; /* Ajusta este valor según lo que necesites */
+  text-align: center;
+  padding-left: 1.2rem;
+  padding-right: 1.2rem;
+}
+
+.select-menu {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 1rem;
+  width: auto;
+  margin-top: 2%;
+  margin-left: 1rem;   /* Aproximadamente igual a mx-3 */
+  margin-right: 1rem;
+  margin-top: 0.25rem; /* Aproximadamente igual a my-1 */
+  margin-bottom: 0.25rem;
+}
+
+.select-menu:focus{
+  outline: none;
+}
+
+.select-menu:hover {
+  background-color: rgb(47, 105, 239);
+    cursor: pointer;
+}
+
+.card-feature {
+  transition: transform var(--transition);
+}
+
+.card-feature:hover {
+  transform: translateY(-5px);
+}
+
+.card-feature i {
+  font-size: 3.5rem;
+  color: var(--primary-color);
+}
+
+.card-product {
+  transition: transform var(--transition);
+}
+
+.card-product:hover {
+  transform: translateY(-5px);
+}
+
+.card-product img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-blog {
+  transition: transform var(--transition);
+}
+
+.card-blog:hover {
+  transform: translateY(-5px);
+}
+
+.card-blog img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn-custom {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-custom:hover {
+  background-color: var(--secondary-color);
+  color: white;
+}
+/* Tipos de Turismo */
+
+
+/* Para bajar el footer */
+main{
+  flex: 1;
+}
+
+/* Carrusel */
+.carrusel-img {
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(0.45) contrast(1.1);
+  transition: transform 10s ease;
+}
+
+.carousel-item.active .carrusel-img {
+  transform: scale(1.1); /* Efecto de un zoom lento */
+}
+
+/* Estilo del caption */
+.caption-left {
+  bottom: 38px;
+  left: 30px;
+  right: auto;
+  text-align: left;
+  padding: 15px 25px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.3));
+  border-left: 4px solid #28a745;
+  box-shadow: 2px 5px 11px rgba(0, 255, 195, 0.4);
+  animation: slideInLeft 1s ease;
+}
+
+.caption-left h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.caption-left p {
+  font-size: 1rem;
+  color: #e0e0e0;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  margin: 0 4px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #28a745, #00bfff);
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+  border: none;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+/* Flechas de navegación con efecto glow */
+.carousel-control-prev-icon, .carousel-control-next-icon {
+  filter: drop-shadow(0 0 5px #28a745);
+}
+
+#carruselTurismo {
+  max-width: 900px;
+  margin: 0 auto; /* Centrado horizontal */
+  border: 15px solid #ffffff;
+  border-radius: 25px;        
+  overflow: hidden; 
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+/* Carrusel */
+
+/* Footer */
+.footer {
+  background-color: var(--dark-color);
+  color: white;
+}
+
+.hover-icon {
+  transition: transform 0.3s, color 0.3s;
+}
+
+.hover-icon:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
+}
+
+.img-fluid{
+  border-radius: 20px;
+  transition: transform 0.3s;
+  box-shadow: 1px 1px 5px rgba(238, 235, 235, 0.5);
+}
+
+.img-fluid:hover{
+  transform: scale(1.05);
+}
+/* Footer */
+
+/* Esto permite que se mantenga en color activo segun la plantilla en la que se este */
+.index {
+  background-color: rgb(47, 105, 239);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: inset 0 0 0 2px var(--light-gray);
+}
+
+/* Animación de entrada para el caption */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Estilos responsivos */
+
+/* Carrusel */
+@media (max-width: 768px) {
+  .carrusel-img {
+    height: 260px;
+  }
+
+  .caption-left {
+    bottom: 15px;
+    left: 20px;
+    padding: 10px 15px;
+  }
+
+  .caption-left h2 {
+    font-size: 1.2rem;
+  }
+
+  .caption-left p {
+    font-size: 0.9rem;
+  }
+}
+/* Animación de "Me gusta" */
+@keyframes like-pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.like-animate {
+  animation: like-pop 0.3s ease;
+}
+
+/* Ajuste tamaño para botones toggle-card-btn y like-btn */
+.toggle-card-btn,
+.like-btn {
+  width: 30px;
+  height: 30px;
+  font-size: 22px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%; /* para mantener el círculo */
+}
+
+.toggle-card-btn i,
+.like-btn i {
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* Ajuste responsivo para móvil */
+@media (max-width: 768px) {
+  .toggle-card-btn,
+  .like-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .toggle-card-btn i,
+  .like-btn i {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .navbar-toggler{
+    margin-right: auto;
+    margin-left: 0.5rem;
+    z-index: 1051;
+  }
+
+  .navbar-custom .navbar-nav{
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .select-menu{
+    font-size: 16px;
+    padding: 10px 20px;
+    width: 100%;
+    border: none;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+    box-sizing: border-box;
+  }
+
+  .select-menu:focus{
+    outline: none;
+  }
+
+  .nav-item{
+    margin-bottom: 12px;
+  }
+
+  #userDropdownBtn{
+    padding: 10px 20px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  #userDropdownBtn img{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+  }
+
+  .dropdown-menu{
+    text-align: center;
+    width: 100%;
+  }
+}

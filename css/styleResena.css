@@ -1,0 +1,77 @@
+/* Reset general */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Banner */
+.banner {
+  background-image: url('../images/bannerResena.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  width: 100%;
+  position: relative;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* Cards */
+.card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  word-wrap: break-word;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 7px 5px 4px #333;
+}
+
+/* Carousel */
+.carousel-item {
+  text-align: center;
+  padding: 20px;
+}
+
+.carousel-item p {
+  font-style: italic;
+}
+
+/* Formularios */
+.form-control {
+  resize: none;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Evitar desbordamientos en mobile */
+.row, .col, .col-12 {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Responsive: texto justificado solo en pantallas grandes */
+@media (max-width: 576px) {
+  .text-justify {
+    text-align: left;
+  }
+}

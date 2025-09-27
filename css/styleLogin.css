@@ -1,0 +1,72 @@
+.login-container {
+  max-width: 360px;
+  margin: 120px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+#cancelBtn {
+  background-color: #f44336;
+  color: white;
+}
+
+#cancelBtn:hover {
+  background-color: #e53935;
+}
+
+.modal-content button {
+  margin: 0 8px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+#yesBtn {
+  background-color: #d9534f;
+  color: white;
+  margin-bottom: 10px;
+}
+
+#yesBtn:hover {
+  background-color: #c9302c;
+}
+
+#noBtn {
+  background-color: #5bc0de;
+  color: white;
+}
+
+#noBtn:hover {
+  background-color: #31b0d5;
+}
+
+#messageOkBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#messageOkBtn:hover {
+  background-color: #45a049;
+}
+
+/* Estilo de éxito o error para el modal de mensaje */
+.modal.success .modal-content {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.modal.error .modal-content {
+  background-color: #ffebee;
+  color: #c62828;
+}
